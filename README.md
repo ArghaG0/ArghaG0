@@ -21,6 +21,4 @@ Computer Science Engineering undergraduate (B.Tech, Expected 2027) specializing 
 *   **Cortis (Social Platform):** Built a web application featuring real-time direct messaging, auto-expiring stories, and automated backend webhooks utilizing Inngest and Clerk.
 *   **Production Discord Systems:** Authored and maintained multiple active bots handling guild automoderation, persistent media playback queues, and comprehensive staff workflow management.
 
-#### Contact
-*   **Email:** arghaghoshup2005@gmail.com
-*   **LinkedIn:** [Add your LinkedIn URL here]
+
