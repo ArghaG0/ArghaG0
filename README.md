@@ -17,7 +17,7 @@ Computer Science Engineering undergraduate (B.Tech, Expected 2027) specializing 
 #### Featured Projects
 
 *   **CardioStack (MLOps Architecture):** Designed an end-to-end cardiovascular disease prediction system. Developed a custom stacking ensemble and deployed a containerized FastAPI inference engine with strict data leakage prevention mechanisms.
-*   **CPL (Competitive Programming League):** Developed a full-stack platform for coding contests featuring real-time Socket.io countdowns, live leaderboards, and fullscreen proctoring with cheat detection.
+*   **CPL (Coding Premier League):** Developed a full-stack platform for coding contests featuring real-time Socket.io countdowns, live leaderboards, and fullscreen proctoring with cheat detection.
 *   **Cortis (Social Platform):** Built a web application featuring real-time direct messaging, auto-expiring stories, and automated backend webhooks utilizing Inngest and Clerk.
 *   **Production Discord Systems:** Authored and maintained multiple active bots handling guild automoderation, persistent media playback queues, and comprehensive staff workflow management.
 
